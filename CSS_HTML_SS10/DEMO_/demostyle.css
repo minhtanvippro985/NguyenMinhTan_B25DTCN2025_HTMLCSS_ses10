@@ -1,0 +1,47 @@
+.container {
+    height: 1000px;
+    /* flex-direction: row; */
+    flex-direction: row;
+
+    /* width: ; */
+    display: flex;
+    /* gap: 10px; */
+    /* align-items: end;
+     */
+    /* justify-content: space-around; */
+    /* justify-content: space-between; */
+    /* justify-content: space-evenly; */
+    flex-wrap: nowrap;
+    justify-content: start;
+    /* align-items: stretch; */
+    border: 2px solid;
+
+
+
+}
+
+
+.c1 {
+    width: 100;
+    /* align-self: center; */
+    /* order: 3; */
+    flex-grow: 1;
+
+
+}
+
+.c2 {
+    width: 100;
+    /* order: 2; */
+
+}
+
+.c3 {
+    width: 100;
+    /* order: 1; */
+}
+
+.c4 {
+    width: 100px;
+    /* order: 4; */
+}
